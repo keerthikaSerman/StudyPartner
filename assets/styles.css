@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap');
+h1,h2,h3,.hero{font-family:'Lexend',sans-serif;}
+.block-container{max-width:1050px;padding-top:4rem;}
+.hero{background:linear-gradient(120deg,#5B42D6,#3F7BE8);color:#fff;border-radius:24px;padding:2.4rem;margin-bottom:1.5rem;}
+.hero h1{color:#fff;margin:0;padding:0 0 .5rem;font-size:2.1rem;}
+.hero p{margin:0;font-size:1.05rem;}
+[data-testid="stVerticalBlockBorderWrapper"]{border-radius:16px;}
+.stButton>button{border-radius:10px;transition:transform .15s;}
+.stButton>button:hover{transform:translateY(-1px);}
