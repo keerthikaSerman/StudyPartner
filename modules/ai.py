@@ -32,7 +32,9 @@ def ask(system, messages, as_json=False):
     try:
         extra = {"response_format": {"type": "json_object"}} if as_json else {}
         p = prefs()
-        style = f" Write in {p['language']} for a {p['level']} student. Preferred length: {p['length']}, but exam marks come first. Keep JSON keys in English."
+        style = f" Write in {p['language']} for a {p['level']} student. Preferred length: {p['length']}, but exam marks come first."
+        style += (" Keep JSON keys in English." if as_json else
+                  " Reply in readable Markdown with headings and paragraphs, never as JSON.")
         with st.spinner("Thinking..."):
             r = Groq(api_key=config.GROQ_API_KEY).chat.completions.create(
                 model=p["model"],
